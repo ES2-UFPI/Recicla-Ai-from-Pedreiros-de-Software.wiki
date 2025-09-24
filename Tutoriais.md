@@ -298,7 +298,7 @@ export default function App() {
 
 ## Introdução
 
-- O **Nativewindow** eh uma biblioteca que compila a sintaxe de estilização do Tailwind para o formato compatível com o **React Native** ( Style Sheets )
+- O **Nativewind** é uma biblioteca que compila a sintaxe de estilização do Tailwind para o formato compatível com o **React Native** ( Style Sheets )
 
 - Tendo em vista que nesse projeto ele será a principal maneira de estilização dos componentes, será anexado abaixo o passo a passo para instalar ele, assim como também um guia básico da sintaxe dele
 
@@ -308,7 +308,7 @@ export default function App() {
 
 ## Instalação
 
- 1) Será preciso instalar o Nativewindow assim como suas dependências
+ 1) Será preciso instalar o Nativewind assim como suas dependências
 
  ```
 npm install nativewind react-native-reanimated@~3.17.4 react-native-safe-area-context@5.4.0
