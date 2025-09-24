@@ -2,8 +2,87 @@
 
 <details>
 
-<summary> React Native + Expo || Exemplo de Hello World </summary>
+<summary> React Native + Expo + Typescript || Exemplo de Hello World </summary>
 
+Criando um App "Hello World" com React Native + Expo + TypeScript
+
+## Vídeo
+----- editar o link\
+[Tutorial em Video](https://drive.google.com/file/d/1Ei6RQUs1LoBEB1BkjPrlZjemdbAXcOBZ/view?usp=sharing) 
+
+## Pré-requisitos
+Antes de começar, você precisa ter instalado:
+
+- Node.js (recomendado LTS) → [Download aqui](https://nodejs.org/pt)
+
+- npm (vem junto com o Node.js) ou yarn
+
+- Expo Go App no celular (Android/iOS), disponível na Google Play Store/App Store
+
+- Git (se quiser versionar seu projeto)
+
+## Passo 1: Criar um novo projeto Expo com TypeScript
+No terminal, execute:
+```bash
+  npx create-expo-app meu-app -t blank-typescript
+```
+Isso cria um projeto chamado `meu-app` já configurado com TypeScript.
+
+## Passo 2: Entrar no projeto e rodar
+```bash
+  cd meu-app
+  npx expo start
+```
+Agora você pode:
+
+ - Escanear o QR Code gerado no terminal com o Expo Go no celular 📱
+ - Rodar no emulador Android/iOS (se tiver configurado)
+## Passo 3: Estrutura inicial do projeto
+Depois de criado, seu projeto terá essa estrutura:
+```bash
+  meu-app/
+  │── App.tsx        # Arquivo principal
+  │── tsconfig.json  # Configurações TypeScript
+  │── package.json   # Dependências e scripts
+  └── node_modules/
+
+```
+## Passo 4: Criar um Hello World
+Abra o arquivo `App.tsx` e substitua pelo seguinte código ou apenas substitua o conteúdo do componente `Text` para Hello World:
+
+```typescript
+import { StatusBar } from "expo-status-bar";
+import { StyleSheet, Text, View } from "react-native";
+
+export default function App() {
+  return (
+    <View style={styles.container}>
+      <Text style={styles.title}>👋 Hello World com React Native + Expo + TypeScript!</Text>
+      <StatusBar style="auto" />
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: "#fff",
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  title: {
+    fontSize: 20,
+    fontWeight: "bold",
+    color: "#1e40af",
+    textAlign: "center",
+    paddingHorizontal: 20,
+  },
+});
+
+```
+```typescript
+<Text>Hello World</Text>
+```
 </details>
 
 <details>
@@ -12,7 +91,7 @@
 
 Para salvar nossos dados iremos utilizar o Supabase, tanto para Auth como para Banco de dados (no fundo é Postgres).
 
-## Video
+## Vídeo
 
 [Tutorial em Video](https://drive.google.com/file/d/1Ei6RQUs1LoBEB1BkjPrlZjemdbAXcOBZ/view?usp=sharing)
 
