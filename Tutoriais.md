@@ -18,7 +18,7 @@ Para salvar nossos dados iremos utilizar o Supabase, tanto para Auth como para B
 
 ## Configuraçao Inicial
 
-- Adicionar dependecias do Supabase ao nosso projeto.
+- Adicionar dependências do Supabase ao nosso projeto.
 
   ```bash
   npx expo install @supabase/supabase-js @react-native-async-storage/async-storage react-native-url-polyfill
