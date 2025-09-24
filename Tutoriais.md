@@ -394,7 +394,7 @@ export default App() {
 }
 ```
 
-**Com isso o Nativewindow estará funcionando no seu projeto**
+**Com isso o Nativewind estará funcionando no seu projeto**
 
 ## Sintaxe
 
