@@ -294,10 +294,6 @@ export default function App() {
 
 <summary> Nativewind || Tailwind CSS</summary>
 
-## Video
-
-[Tutorial em Video](www.aaa.com)
-
 #  Nativewind | Tailwind 
 
 ## Introdução
@@ -305,6 +301,10 @@ export default function App() {
 - O **Nativewindow** eh uma biblioteca que compila a sintaxe de estilização do Tailwind para o formato compatível com o **React Native** ( Style Sheets )
 
 - Tendo em vista que nesse projeto ele será a principal maneira de estilização dos componentes, será anexado abaixo o passo a passo para instalar ele, assim como também um guia básico da sintaxe dele
+
+## Video
+
+[Tutorial em Video](www.aaa.com)
 
 ## Instalação
 
