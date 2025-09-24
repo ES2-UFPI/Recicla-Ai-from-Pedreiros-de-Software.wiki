@@ -10,7 +10,7 @@ Para salvar nossos dados iremos utilizar o Supabase, tanto para Auth como para B
 
 ## Video
 
-[Tutorial em Video](www.aaa.com)
+[Tutorial em Video](https://drive.google.com/file/d/1Ei6RQUs1LoBEB1BkjPrlZjemdbAXcOBZ/view?usp=sharing)
 
 ## Configuraçao Inicial
 
