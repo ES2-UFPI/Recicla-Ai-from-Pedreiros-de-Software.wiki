@@ -83,6 +83,12 @@ const styles = StyleSheet.create({
 ```typescript
 <Text>Hello World</Text>
 ```
+## Resultado esperado
+Ao rodar o app, você verá uma tela com o texto:
+```bash
+  👋 Hello World com React Native + Expo + TypeScript!
+```
+
 </details>
 
 <details>
