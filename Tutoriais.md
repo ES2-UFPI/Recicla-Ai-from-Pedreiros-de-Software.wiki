@@ -332,7 +332,7 @@ module.exports = {
  
  - Criar um arquivo CSS **( global.css ) **para adicionar as diretivas do tailwind
 
- ```
+ ```javascript
  @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -340,7 +340,7 @@ module.exports = {
 
 3) Adicionar as configurações do Babel **( babel.config.js )**
 
-```
+```javascript
 module.exports = function (api) {
   api.cache(true);
   return {
@@ -356,7 +356,7 @@ module.exports = function (api) {
 
 - Criar um arquivo chamado **metro.config.js** no diretório raiz do projeto e adicionar as seguintes configurações
 
-```
+```javascript
 const { getDefaultConfig } = require("expo/metro-config");
 const { withNativeWind } = require('nativewind/metro');
  
@@ -367,7 +367,7 @@ module.exports = withNativeWind(config, { input: './global.css' })
 
 5) Importar o arquivo global CSS criado acima no componente raiz **( App.js )**
 
-```
+```javascript
 import "./global.css"
  
 export default App() {
@@ -377,7 +377,7 @@ export default App() {
 
 6) Modificar as configurações do json ** ( app.json )**
 
-```
+```javascript
 {
   "expo": {
     "web": {
