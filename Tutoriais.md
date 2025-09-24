@@ -4,6 +4,8 @@
 
 <details>
 
+<summary> Exemplo de Hello World </summary>
+
 <summary> Exemplo de Persistência </summary>
 
 Para salvar nossos dados iremos utilizar o Supabase, tanto para Auth como para Banco de dados (no fundo é Postgres).
