@@ -2,7 +2,7 @@
 
 <details>
 
-<summary> Exemplo de Hello World </summary>
+<summary> Exemplo de Hello World com React Native + Expo</summary>
 
 </details>
 
