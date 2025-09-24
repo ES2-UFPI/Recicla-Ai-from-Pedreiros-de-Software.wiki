@@ -1,10 +1,12 @@
 # Tutoriais das Tecnologias Utilizadas
 
-
-
 <details>
 
 <summary> Exemplo de Hello World </summary>
+
+</details>
+
+<details>
 
 <summary> Exemplo de Persistência </summary>
 
