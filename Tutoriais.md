@@ -287,9 +287,16 @@ export default function App() {
 </details>
 
 
+
+
+
 <details>
+
 <summary> Nativewind || Tailwind CSS</summary>
 
+## Video
+
+[Tutorial em Video](www.aaa.com)
 
 #  Nativewind | Tailwind 
 
