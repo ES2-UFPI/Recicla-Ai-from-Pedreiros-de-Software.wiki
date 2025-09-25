@@ -2,6 +2,185 @@
 
 ## Detalhamento dos módulos
 
+# Detalhamento dos Módulos - Recicla.AI
+
+## Módulo de Gerenciamento de Usuários
+Este módulo é responsável pelo gerenciamento completo das contas dos três tipos de usuários da plataforma: Geradores, Coletores e Receptores.
+
+### Funcionalidades:
+- Cadastro de novos usuários, com distinção entre os perfis: **Gerador**, **Coletor** e **Receptor**.
+- Autenticação de usuários via e-mail/senha ou provedores sociais.
+- Gerenciamento de perfil (edição de dados pessoais, de contato e, para Coletores/Receptores, informações comerciais).
+- Recuperação de senha
+
+### Interfaces:
+- Tela de onboarding com seleção do tipo de perfil.
+- Formulários de edição de perfil, com campos condicionais baseados no tipo de usuário.
+- Tela de perfil com edição de dados.
+- Modal de confirmação para ações criticas.
+
+### Integrações:
+- Supabase Auth para toda a lógica de autenticação, gerenciamento de sessão e segurança de senhas.
+- Módulo de Avaliação e Feedback: Para exibir a nota média do usuário em seu perfil público.
+
+### Padrões de Projeto Utilizados:
+**Factory Pattern**: Utilizado para criar instâncias de usuários de acordo com o tipo (Gerador, Coletor, Receptor). A factory centraliza a lógica de criação, aplicando validações específicas para cada tipo de usuário, configurações iniciais de permissões e recursos disponíveis no aplicativo.
+
+**Facade:** Simplifica a interação com o sistema de autenticação e perfis. Uma `UserFacade` expõe métodos simples como `login(email, senha)` ou `updateProfile(dados)`, ocultando a complexidade de interagir com o Supabase Auth para autenticar e com a tabela `profiles` do banco de dados para atualizar os dados.
+
+
+## Módulo de Gestão de Pontos de Coleta
+Gerencia o cadastro, visualização e manutenção dos pontos de coleta no mapa da plataforma.
+
+### Funcionalidades:
+- Cadastro de novos pontos de coleta no mapa (disponível para Coletores e Receptores).
+- Visualização de pontos de coleta em um mapa interativo.
+- Busca e filtragem de pontos por tipo de material aceito, distância ou avaliação.
+- Visualização de detalhes de um ponto de coleta (horário de funcionamento, responsável, materiais aceitos).
+
+### Interfaces:
+- Tela principal com o mapa interativo
+- Formulário de cadastro/edição de ponto de coleta, com seleção de localização no mapa
+- Tela de detalhes do ponto com informações completas
+- Filtros por tipo de material e distância
+
+
+### Integrações:
+- API de mapas
+- Sistema de geolocalização do dispositivo
+
+### Padrões de Projeto Utilizados:
+**Observer Pattern**: O mapa atua como um `Observer`. O serviço que gerencia os pontos de coleta atua como o `Subject`. Quando um novo ponto de coleta é cadastrado ou um filtro é aplicado, o `Subject` notifica o mapa para que ele se atualize e renderize os novos marcadores, mantendo a interface sempre sincronizada com os dados.
+
+**Facade Pattern**: Simplifica a interação com as APIs de mapas e geolocalização, fornecendo uma interface única para operações complexas como busca por proximidade, cálculo de rotas e geocodificação reversa.
+
+## Módulo de de Coleta e Entrega
+Responsável pelo controle completo do fluxo de entrega de materiais recicláveis.
+
+### Funcionalidades:
+- Pré-registro de entrega pelo Gerador
+- Confirmação de recebimento (Coletor/Receptor)
+- Rastreamento de status da entrega
+- Histórico de entregas realizadas
+- Geração de comprovantes digitais
+- Cancelamento de entregas pré-registradas
+
+### Interfaces:
+- Formulário de pré-registro com seleção de materiais
+- QR Code para confirmação rápida
+- Timeline de status da entrega
+- Histórico com filtros por período
+- Histórico de todas as coletas e entregas para cada usuário
+
+### Integrações:
+- Sistema de geração de QR Code
+- Sistema de notificações em tempo real
+- Integração com módulo de pagamentos
+
+### Padrões de Projeto Utilizados:
+**State Pattern**: Gerencia os diferentes estados de uma entrega (pré-registrada, em trânsito, recebida, confirmada, cancelada), com comportamentos e validações específicas para cada estado
+
+**Facade**: Para simplificar as operações complexas do fluxo de entrega. O controller interage com uma EntregaFacade que possui métodos como iniciarEntregaGerador() ou finalizarEntregaColetor(), que por sua vez orquestram as atualizações no banco de dados, a mudança de estado e a notificação de outros módulos
+
+## Módulo de Avaliações
+Gerencia o sistema de avaliações mútuas entre os usuários da plataforma.
+
+### Funcionalidades:
+- Avaliação pós-entrega (1-5 estrelas)
+- Comentários opcionais nas avaliações
+- Cálculo de média de avaliações
+- Visualização de histórico de avaliações
+
+### Interfaces:
+- Modal de avaliação pós-transação
+- Exibição da nota média e comentários no perfil público do usuário
+
+### Integrações:
+- Módulo de Coleta e Entrega: Habilita a funcionalidade de avaliação somente após a conclusão de uma entrega entre as partes
+- Módulo de Usuários: Fornece os dados de avaliação para serem exibidos nos perfis
+
+### Padrões de Projeto Utilizados:
+**Strategy:** Pode ser utilizado para definir diferentes algoritmos de cálculo de reputação. Inicialmente, pode ser uma `EstrategiaMediaSimples`, mas no futuro, poderia ser trocada por uma `EstrategiaMediaPonderada` (que dá mais peso para avaliações mais recentes ou de usuários com maior reputação) sem alterar o restante do código do módulo.
+
+**Proxy:** Um `ProxyDeAvaliacao` pode ser usado para controlar o acesso à funcionalidade de avaliação. Ele pode verificar se uma transação entre os dois usuários realmente foi concluída antes de permitir que a avaliação seja registrada, adicionando uma camada de segurança e validação de regras de negócio.
+
+
+## Módulo de Gamificação
+Responsável pelo sistema de incentivos e recompensas para Geradores e Coletores.
+
+### Funcionalidades:
+- Sistema de pontos/moedas 
+- Resgate de recompensas
+
+
+### Interfaces:
+- Dashboard de gamificação com progresso
+- Catálogo de recompensas
+
+### Integrações:
+- Sistema de cálculo de pontos
+- Integração com parceiros para recompensas
+- Sistema de notificações para conquistas
+
+### Padrões de Projeto Utilizados:
+**Strategy Pattern**: Implementa diferentes estratégias de cálculo de pontos baseadas no tipo de material, quantidade, frequência de entregas e participação em desafios especiais.
+
+**Composite Pattern**: Organiza hierarquicamente as conquistas e badges, permitindo conquistas compostas que dependem de múltiplas conquistas menores.
+
+## Módulo de Pagamentos
+Gerencia as transações financeiras entre Receptores e Coletores.
+
+### Funcionalidades:
+- Registro de valores por tipo de material
+- Processamento de pagamentos para Coletores
+- Histórico de transações
+- Relatórios financeiros
+- Sistema de saldo e saques
+- Comprovantes de pagamento
+
+### Interfaces:
+- Tela de saldo disponível
+- Histórico de transações com filtros
+- Formulário de solicitação de saque
+- Configuração de dados bancários
+
+### Integrações:
+- Gateway de pagamento (Stripe/PagSeguro)
+- Sistema bancário para transferências
+- Geração de relatórios fiscais
+- Sistema de notificações de pagamento
+
+### Padrões de Projeto Utilizados:
+**Facade Pattern**: Simplifica a integração com múltiplos gateways de pagamento, fornecendo uma interface única para processar transações independente do provedor.
+
+**Observer:** O `ServicoDeGamificacao` se registra como um observador do `ModuloDeColeta`. Quando uma entrega de um Gerador é confirmada com sucesso (um evento), o `ModuloDeColeta` notifica seus observadores. O `ServicoDeGamificacao` então reage a essa notificação, calculando e adicionando as moedas ao perfil do Gerador correspondente.
+
+
+## Módulo de Relatórios e Analises
+Fornece insights e relatórios detalhados para todos usuarios 
+
+### Funcionalidades:
+- Geração de relatórios personalizados com filtros (período, tipo de material, etc.), específicos para cada perfil:
+    - Para Geradores: Relatórios sobre o total de material reciclado, o impacto ambiental gerado (ex: CO₂ economizado), e o total de moedas ganhas.
+    - Para Coletores: Relatórios sobre o volume de material coletado, as entregas realizadas para Receptores e os ganhos financeiros obtidos.
+    - Para Receptores: Relatórios sobre o volume de material recebido (por tipo ou por Coletor), pagamentos efetuados e uma funcionalidade exclusiva de controle de estoque.
+
+### Interfaces:
+- Tela de Dashboard com gráficos adaptáveis ao perfil do usuário
+- Formulário de geração de relatórios com filtros relevantes para cada tipo de conta
+
+### Integrações:
+- Módulo de Coleta e Entrega: É a fonte primária de dados para todas as transações de materiais.
+- Módulo de Gamificação: Fornece os dados de moedas e recompensas para os relatórios dos Geradores.
+- Módulo de Pagamentos: Fornece os dados financeiros para os relatórios de Coletores e Receptores.
+
+### Padrões de Projeto Utilizados:
+
+**Builder**: Essencial para construir os diferentes tipos de relatórios de forma flexível. Em vez de ter uma lógica complexa e cheia de condicionais, o padrão Builder permite a criação de um `Relatorio` passo a passo. Um `Diretor` (Director) analisa o perfil do usuário e utiliza o `Builder` correspondente (`GeradorReportBuilder`, `ColetorReportBuilder`, etc.) para montar um relatório com as seções e dados corretos, garantindo que cada perfil receba apenas as informações que lhe são pertinentes.
+
+**Facade**: Uma `RelatorioFacade` simplifica a interação do frontend com a complexidade da geração de relatórios. O frontend faz uma única chamada, como `gerarRelatorioParaUsuarioAtual(filtros)`, e a fachada se encarrega de identificar o perfil do usuário, invocar o `Diretor` com o `Builder` correto, executar a consulta no Supabase e retornar os dados já formatados. Isso isola a complexidade e mantém o código do controller limpo.
+
+
 ## Diagrama de implantação
 
 ## Definição Tecnológica
