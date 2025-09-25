@@ -183,16 +183,28 @@ Fornece insights e relatórios detalhados para todos usuarios
 
 ![Diagrama de implantacao](https://i.imgur.com/sdU1IBf.png)
 
-A aplicacao Recicla-ai eh um aplicativo mobile planejada para facilitar o processo de captacao de entrega de residuos reciclaveis para remetentes que se interessem por estes. Abaixo, sera listado os componentes e suas interacoes: 
+A aplicação Recicla-aí é um aplicativo mobile planejado para facilitar o processo de captação de entrega de resíduos recicláveis para remetentes que se interessem por estes. Abaixo, será listado os componentes e suas interações: 
 
 ## Componentes
 
-- **Frontend Mobile Application**: Uma aplicacao mobile feita com ReactNative + Typescript + Nativewind. Ela sera responsavel pela camada de apresentacao, de modo a oferecer uma experiencia interativa ao usuario. Sera responsavel por fazer as requisicoes a API do supabase afim de adquirir e gravar os dados necessarios para o fluxo da aplicacao funcionar corretamente
+- **Frontend Mobile Application**Uma aplicação mobile feita com React Native + Typescript + Nativewind. Ela será responsável pela camada de apresentação, de modo a oferecer uma experiência interativa ao usuário. Será responsável por fazer as requisições a API do supabase a fim de adquirir e gravar os dados necessários para o fluxo da aplicação funcionar corretamente
 
-- **Supabase API**: O Supabase fornece uma API REST automaticamente gerada baseada no esquema do banco de dados, além de APIs para autenticação, autorização (Row Level Security), storage de arquivos e real-time subscriptions. A plataforma gerencia automaticamente a lógica de acesso aos dados, autenticação de usuários via JWT, e operações CRUD, servindo como backend-as-a-service completo para a aplicação móvel.
+- **Supabase API**O Supabase fornece uma API REST automaticamente gerada baseada no esquema do banco de dados, além de APIs para autenticação, autorização (Row Level Security), storage de arquivos e real-time subscriptions. A plataforma gerencia automaticamente a lógica de acesso aos dados, autenticação de usuários via JWT, e operações CRUD, servindo como backend-as-a-service completo para a aplicação móvel.
 
-- **PostgreSQL Database (Supabase)**: Hospedado na infraestrutura do Supabase, o banco de dados PostgreSQL armazena os dados da aplicação, incluindo informações de usuários, registros e documentos. Ele suporta operações de escrita e leitura realizadas através das APIs do Supabase, com recursos avançados como triggers, functions, Row Level Security (RLS) para controle de acesso granular, e real-time subscriptions para sincronização de dados em tempo real.
+- **PostgreSQL Database (Supabase)**Hospedado na infraestrutura do Supabase, o banco de dados PostgreSQL armazena os dados da aplicação, incluindo informações de usuários, registros e documentos. Ele suporta operações de escrita e leitura realizadas através das APIs do Supabase, com recursos avançados como triggers, functions, Row Level Security (RLS) para controle de acesso granular, e real-time subscriptions para sincronização de dados em tempo real.
 
-- **Supabase Edge Functions**: Executadas na edge da rede Supabase usando Deno, essas funções serverless processam lógicas de negócio complexas, integrações com APIs externas, processamento de webhooks e automações. Elas são acionadas por eventos do banco de dados, chamadas HTTP diretas da aplicação móvel, ou triggers baseados em mudanças de dados, otimizando operações de negócio e mantendo a aplicação móvel leve e responsiva.
+- **Supabase Edge Functions**Executadas na edge da rede Supabase usando Deno, essas funções serverless processam lógicas de negócio complexas, integrações com APIs externas, processamento de webhooks e automações. Elas são acionadas por eventos do banco de dados, chamadas HTTP diretas da aplicação móvel, ou triggers baseados em mudanças de dados, otimizando operações de negócio e mantendo a aplicação móvel leve e responsiva.
+
+## Fluxo de dados
+
+- O usuário interage com a aplicação pelo Frontend Mobile Application
+
+- Através dele, o usuário é capaz de fazer chamadas para a API do Supabase, que processa elas e se comunicará com o banco PostgreSQL que ele também implementa
+
+## Tecnologias 
+
+- **Frontend** : React Native + TypeScript + Nativewind
+- **Banco de Dados** : Supabase
+
 
 # Definição Tecnológica
