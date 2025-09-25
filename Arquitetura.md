@@ -187,13 +187,13 @@ A aplicação Recicla-aí é um aplicativo mobile planejado para facilitar o pro
 
 ## Componentes
 
-- **Frontend Mobile Application**Uma aplicação mobile feita com React Native + Typescript + Nativewind. Ela será responsável pela camada de apresentação, de modo a oferecer uma experiência interativa ao usuário. Será responsável por fazer as requisições a API do supabase a fim de adquirir e gravar os dados necessários para o fluxo da aplicação funcionar corretamente
+- **Frontend Mobile Application** : Uma aplicação mobile feita com React Native + Typescript + Nativewind. Ela será responsável pela camada de apresentação, de modo a oferecer uma experiência interativa ao usuário. Será responsável por fazer as requisições a API do supabase a fim de adquirir e gravar os dados necessários para o fluxo da aplicação funcionar corretamente
 
-- **Supabase API**O Supabase fornece uma API REST automaticamente gerada baseada no esquema do banco de dados, além de APIs para autenticação, autorização (Row Level Security), storage de arquivos e real-time subscriptions. A plataforma gerencia automaticamente a lógica de acesso aos dados, autenticação de usuários via JWT, e operações CRUD, servindo como backend-as-a-service completo para a aplicação móvel.
+- **Supabase API** : O Supabase fornece uma API REST automaticamente gerada baseada no esquema do banco de dados, além de APIs para autenticação, autorização (Row Level Security), storage de arquivos e real-time subscriptions. A plataforma gerencia automaticamente a lógica de acesso aos dados, autenticação de usuários via JWT, e operações CRUD, servindo como backend-as-a-service completo para a aplicação móvel.
 
-- **PostgreSQL Database (Supabase)**Hospedado na infraestrutura do Supabase, o banco de dados PostgreSQL armazena os dados da aplicação, incluindo informações de usuários, registros e documentos. Ele suporta operações de escrita e leitura realizadas através das APIs do Supabase, com recursos avançados como triggers, functions, Row Level Security (RLS) para controle de acesso granular, e real-time subscriptions para sincronização de dados em tempo real.
+- **PostgreSQL Database(Supabase)** :Hospedado na infraestrutura do Supabase, o banco de dados PostgreSQL armazena os dados da aplicação, incluindo informações de usuários, registros e documentos. Ele suporta operações de escrita e leitura realizadas através das APIs do Supabase, com recursos avançados como triggers, functions, Row Level Security (RLS) para controle de acesso granular, e real-time subscriptions para sincronização de dados em tempo real.
 
-- **Supabase Edge Functions**Executadas na edge da rede Supabase usando Deno, essas funções serverless processam lógicas de negócio complexas, integrações com APIs externas, processamento de webhooks e automações. Elas são acionadas por eventos do banco de dados, chamadas HTTP diretas da aplicação móvel, ou triggers baseados em mudanças de dados, otimizando operações de negócio e mantendo a aplicação móvel leve e responsiva.
+- **Supabase Edge Functions** :Executadas na edge da rede Supabase usando Deno, essas funções serverless processam lógicas de negócio complexas, integrações com APIs externas, processamento de webhooks e automações. Elas são acionadas por eventos do banco de dados, chamadas HTTP diretas da aplicação móvel, ou triggers baseados em mudanças de dados, otimizando operações de negócio e mantendo a aplicação móvel leve e responsiva.
 
 ## Fluxo de dados
 
