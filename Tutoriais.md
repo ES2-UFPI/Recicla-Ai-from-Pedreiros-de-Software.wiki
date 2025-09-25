@@ -840,36 +840,3 @@ export default function ExemploCompleto() {
   );
 }
 ```
-
-Tutorial em vídeo: https://youtu.be/jkY_M73GFQo
-
-Instalar Node.js
-
-Baixe e instale o Node.js em https://nodejs.org/
-
-Depois, confirme a instalação no terminal:
-
-carbon (3)
-Instalar o Expo CLI
-
-No terminal, digite:
-
-carbon (2)
-Criar o projeto Expo
-
-carbon (4)
-Isso abrirá um QR Code no terminal.
-
-Instale o app Expo Go no seu celular e escaneie o código para ver o app rodando.
-
-Usaremos o React Native Maps, que funciona bem com Expo.
-
-carbon (5)
-Conteúdo da aplicação exemplo:
-
-carbon (6)
-Salve o arquivo.
-
-No terminal, o Expo recarregará automaticamente.
-
-Abra o app Expo Go no celular e veja o mapa funcionando.
