@@ -1,8 +1,6 @@
-## Visão geral
+# Visão geral
 
-## Detalhamento dos módulos
-
-# Detalhamento dos Módulos - Recicla.AI
+# Detalhamento dos módulos
 
 ## Módulo de Gerenciamento de Usuários
 Este módulo é responsável pelo gerenciamento completo das contas dos três tipos de usuários da plataforma: Geradores, Coletores e Receptores.
@@ -181,6 +179,6 @@ Fornece insights e relatórios detalhados para todos usuarios
 **Facade**: Uma `RelatorioFacade` simplifica a interação do frontend com a complexidade da geração de relatórios. O frontend faz uma única chamada, como `gerarRelatorioParaUsuarioAtual(filtros)`, e a fachada se encarrega de identificar o perfil do usuário, invocar o `Diretor` com o `Builder` correto, executar a consulta no Supabase e retornar os dados já formatados. Isso isola a complexidade e mantém o código do controller limpo.
 
 
-## Diagrama de implantação
+# Diagrama de implantação
 
-## Definição Tecnológica
+# Definição Tecnológica
