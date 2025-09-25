@@ -386,7 +386,7 @@ export default function App() {
 - Tendo em vista que nesse projeto ele será a principal maneira de estilização dos componentes, será anexado abaixo o passo a passo para instalar ele, assim como também um guia básico da sintaxe dele
 
 ## Video
-[[Tutorial em Video](https://claude.ai/chat/www.aaa.com)](www.aaa.com)
+[[Tutorial em Video](https://youtu.be/oH6GAXLZD6E)](https://youtu.be/oH6GAXLZD6E)
 
 ## Instalação
  1) Será preciso instalar o Nativewind assim como suas dependências
