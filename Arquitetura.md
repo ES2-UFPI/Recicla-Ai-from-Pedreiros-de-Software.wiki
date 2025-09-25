@@ -181,6 +181,7 @@ Fornece insights e relatórios detalhados para todos usuarios
 
 # Diagrama de implantação
 
-<img src='https://imgur.com/a/nI60i6P.jpg'/>
+![Diagrama de implantacao](https://i.imgur.com/XXXXX.png)
+
 
 # Definição Tecnológica
