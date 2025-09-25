@@ -199,7 +199,7 @@ A aplicação Recicla-aí é um aplicativo mobile planejado para facilitar o pro
 
 - O usuário interage com a aplicação pelo Frontend Mobile Application
 
-- Através dele, o usuário é capaz de fazer chamadas para a API do Supabase, que processa elas e se comunicará com o banco PostgreSQL que ele também implementa
+- Através dele, o usuário é capaz de fazer chamadas para a API do Supabase, que processa elas e se comunicará com o banco PostgreSQL que ele também implementa com o intuito de armazenar pontos de coleta, demanda de pedidos, etc.
 
 ## Tecnologias 
 
