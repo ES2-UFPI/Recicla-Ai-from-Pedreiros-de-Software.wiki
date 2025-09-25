@@ -183,5 +183,14 @@ Fornece insights e relatórios detalhados para todos usuarios
 
 ![Diagrama de implantacao](https://i.imgur.com/sdU1IBf.png)
 
+A aplicacao Recicla-ai eh um aplicativo mobile planejada para facilitar o processo de captacao de entrega de residuos reciclaveis para remetentes que se interessem por estes. Abaixo, sera listado os componentes e suas interacoes: 
+
+## Componentes
+
+- Frontend Mobile Application: Uma aplicacao mobile feita com ReactNative + Typescript + Nativewind. Ela sera responsavel pela camada de apresentacao, de modo a oferecer uma experiencia interativa ao usuario. Sera responsavel por fazer as requisicoes a API do supabase afim de adquirir e gravar os dados necessarios para o fluxo da aplicacao funcionar corretamente
+
+- Supabase API: O Supabase fornece uma API REST automaticamente gerada baseada no esquema do banco de dados, além de APIs para autenticação, autorização (Row Level Security), storage de arquivos e real-time subscriptions. A plataforma gerencia automaticamente a lógica de acesso aos dados, autenticação de usuários via JWT, e operações CRUD, servindo como backend-as-a-service completo para a aplicação móvel.
+
+- PostgreSQL Database (Supabase): Hospedado na infraestrutura do Supabase, o banco de dados PostgreSQL armazena os dados da aplicação, incluindo informações de usuários, registros e documentos. Ele suporta operações de escrita e leitura realizadas através das APIs do Supabase, com recursos avançados como triggers, functions, Row Level Security (RLS) para controle de acesso granular, e real-time subscriptions para sincronização de dados em tempo real.
 
 # Definição Tecnológica
