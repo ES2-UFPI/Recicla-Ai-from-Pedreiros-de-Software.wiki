@@ -88,7 +88,7 @@ Ao rodar o app, você verá uma tela com o texto:
 ```bash
   👋 Hello World com React Native + Expo + TypeScript!
 ```
-![Resultado](./images/hello_world.jpg)
+[![hello-world.jpg](https://i.postimg.cc/PqpYFbtC/hello-world.jpg)](https://postimg.cc/gwpxxZLp)
 </details>
 
 <details>
