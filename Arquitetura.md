@@ -1,5 +1,71 @@
 # Visão geral
 
+### Organização Geral
+
+### O aplicativo Recicla Aí é organizado em uma arquitetura modular, dividida em seis subsistemas principais:
+
+- Gerenciamento de Usuários e Perfis
+
+- Mapa e Pontos de Coleta
+
+- Coleta e Entrega
+
+- Gamificação e Recompensas
+
+- Avaliação e Feedback
+
+- Relatórios e Estoque (exclusivo para Receptores)
+
+Essa divisão garante uma organização top-down, permitindo separar responsabilidades, facilitar a manutenção e possibilitar a evolução futura do sistema.
+
+### Regras de Comunicação entre Módulos
+
+- O Módulo de Usuários atua como núcleo de identidade e autenticação, sendo consumido pelos demais para associar dados e permissões a cada ação.
+
+- O Módulo de Mapa se comunica com o Módulo de Coleta e Entrega, permitindo que a seleção de um ponto no mapa inicie uma transação de coleta.
+
+- O Módulo de Coleta e Entrega centraliza as operações transacionais e notifica os demais (ex.: envia eventos para Gamificação, habilita Avaliação, fornece dados para Relatórios).
+
+- O Módulo de Gamificação é reativo, sendo notificado a cada transação finalizada para conceder pontos.
+
+- O Módulo de Avaliação só é habilitado após confirmação de entregas, garantindo confiabilidade no processo.
+
+- O Módulo de Relatórios consome dados consolidados das entregas para gerar dashboards e relatórios.
+
+Essa comunicação é feita majoritariamente por chamadas assíncronas e eventos internos (Observer), evitando acoplamento forte entre módulos.
+
+### Uso de Bibliotecas e Tecnologias de Terceiros
+
+- Supabase (Auth e Banco de Dados): autenticação, persistência e segurança de dados.
+
+- React Native + Expo: base de desenvolvimento mobile multiplataforma.
+
+- React Native Maps (Google Maps ou OpenStreetMap): renderização de mapas interativos e serviços de geolocalização.
+
+- Bibliotecas de gráficos (ex.: Recharts ou Victory Native): geração de dashboards e relatórios visuais.
+
+Essas bibliotecas são integradas aos módulos, mas encapsuladas em camadas de serviço e fachadas (Facade), reduzindo dependência direta.
+
+### Comunicação com Sistemas Externos
+
+- APIs de Mapas (Google/OpenStreetMap): consultas de geolocalização, renderização de mapas e cálculo de rotas.
+
+- Serviços de autenticação social (Google/Facebook login): alternativa de login para usuários.
+
+- Possível integração futura com meios de pagamento externos (ex.: PIX, cartão) via gateways de pagamento.
+
+### Padrão Arquitetural
+
+O sistema adota o padrão Camadas (Layered Architecture), organizado em três principais níveis:
+
+- Apresentação (Frontend/App): telas de interação, formulários, mapas, dashboards.
+
+- Serviços/Negócio: lógica de autenticação, transações de coleta, regras de gamificação, cálculos de relatórios.
+
+- Persistência e Integração: acesso ao banco (Supabase), APIs de mapas e serviços externos.
+
+Adicionalmente, alguns módulos seguem o padrão MVVM (Model-View-ViewModel), separando claramente os dados (Model), a interface (View) e a lógica de apresentação (ViewModel).
+
 # Detalhamento dos módulos
 
 ## Módulo de Gerenciamento de Usuários
