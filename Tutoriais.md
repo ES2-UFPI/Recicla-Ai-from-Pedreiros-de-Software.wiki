@@ -7,8 +7,7 @@
 Criando um App "Hello World" com React Native + Expo + TypeScript
 
 ## Vídeo
------ editar o link\
-[Tutorial em Video](https://drive.google.com/file/d/1Ei6RQUs1LoBEB1BkjPrlZjemdbAXcOBZ/view?usp=sharing) 
+[Tutorial em Video](https://drive.google.com/file/d/1G4tYWzrU80BvjWmGH6nUiqr2uD79HE50/view?usp=sharing) 
 
 ## Pré-requisitos
 Antes de começar, você precisa ter instalado:
