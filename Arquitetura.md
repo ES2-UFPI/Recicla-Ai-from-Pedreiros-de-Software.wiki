@@ -181,7 +181,9 @@ Fornece insights e relatórios detalhados para todos usuarios
 
 # Diagrama de implantação
 
-![Diagrama de implantacao](https://i.imgur.com/sdU1IBf.png)
+![Diagrama de implantacao](
+<img width="2990" height="3840" alt="image" src="https://github.com/user-attachments/assets/c9137877-d022-452d-9505-060fa8609a94" />
+)
 
 A aplicação Recicla-aí é um aplicativo mobile planejado para facilitar o processo de captação de entrega de resíduos recicláveis para remetentes que se interessem por estes. Abaixo, será listado os componentes e suas interações: 
 
