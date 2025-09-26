@@ -274,3 +274,57 @@ A aplicação Recicla-aí é um aplicativo mobile planejado para facilitar o pro
 
 
 # Definição Tecnológica
+A escolha das tecnologias e frameworks para o desenvolvimento desta aplicação foi pautada na busca por eficiência, escalabilidade, e uma excelente experiência de desenvolvimento e de usuário. A seguir, detalhamos as ferramentas que compõem nosso stack tecnológico e as razões estratégicas para sua adoção.
+
+Core da Aplicação
+
+- Linguagem: `Typescript`
+
+- Framework Mobile: `React Native`
+
+- Ambiente de Desenvolvimento: `Expo Go`
+
+- Estilização: `Nativewind`
+
+- Backend as a Service (BaaS) / Banco de Dados: `Supabase`
+
+### `Typescript`:
+
+Para garantir um código robusto, de fácil manutenção e menos propenso a erros em tempo de execução, optamos pelo TypeScript. Como um superset do JavaScript, ele nos permite adicionar tipagem estática ao nosso código.
+
+- Vantagens para o projeto:
+
+  - Detecção de Erros: A checagem de tipos em tempo de desenvolvimento nos ajuda a identificar e corrigir bugs antes mesmo de a aplicação ser executada.
+
+### `React Native`:
+
+O React Native foi escolhido como o framework principal para o desenvolvimento do aplicativo mobile. Sua principal vantagem é a capacidade de criar aplicações nativas para Android e iOS a partir de um único código-base.
+
+- Vantagens para o projeto:
+
+  - Economia de Tempo e Recursos: Desenvolvemos para ambas as plataformas simultaneamente, o que acelera o ciclo de desenvolvimento e reduz custos.
+
+  - Performance Nativa: Diferente de outras abordagens híbridas, o React Native compila para componentes de interface de usuário nativos, garantindo uma experiência fluida e responsiva para o usuário final, algo crucial para a funcionalidade do mapa e a interação com os pontos de coleta.
+
+### `Expo Go`:
+
+Para acelerar nosso fluxo de trabalho, utilizamos o Expo Go. Esta ferramenta permite visualizar e testar o aplicativo em dispositivos físicos (Android e iOS) de forma instantânea, sem a necessidade de compilar o código nativo a cada alteração.
+
+- Vantagens para o projeto:
+
+  - Live Reloading: Qualquer alteração no código é refletida em tempo real no aplicativo, tornando o desenvolvimento da interface e a depuração de funcionalidades extremamente rápidos.
+
+  - Facilidade de Compartilhamento: Podemos compartilhar o progresso do desenvolvimento com stakeholders de maneira simples, através de um QR Code, facilitando a coleta de feedbacks.
+
+  - Abstração de Configurações Nativas: O Expo gerencia muitas das complexidades de configuração nativa, permitindo que a equipe foque na lógica de negócio da aplicação.
+
+### `Supabase`:
+
+Como solução de backend, escolhemos o Supabase, uma alternativa open-source ao Firebase que utiliza PostgreSQL. Ele nos fornece um conjunto robusto de ferramentas prontas para uso, o que nos permite focar na experiência do usuário em vez de gerenciar infraestrutura de servidor.
+
+- Vantagens para o projeto:
+
+   - Banco de Dados PostgreSQL: Um banco de dados relacional poderoso e confiável, ideal para estruturar os dados complexos de usuários, pontos de coleta, registros de lixo e relatórios.
+
+  - Autenticação Integrada: Oferece um sistema de gerenciamento de usuários completo e seguro para os três perfis da aplicação (Gerador, Coletor, Receptor).
+
