@@ -14,6 +14,7 @@
   - [ ] Criação das tabelas de cada entidade
   - [ ] Definir o relacionamento entre as entidades
   - [ ] Criar a API no projeto
+  - [ ] Definir e criar Auth Policies e Edge functions para as Tabelas
 
 * Cadastro ( #9 ) - P0
 
