@@ -2,21 +2,21 @@
 
 ### Itens selecionados:
 
-* Criação do roteamento de tela ( #26 ) - P0
+* Criação do roteamento de tela ( #26 ) - P0 - 13 pontos
   - [ ] Criação do projeto inicial
   - [ ] Mapa
   - [ ] Opções
   - [ ] Histórico
   - [ ] Perfil
 
-* Estruturação do Banco de Dados ( #25 ) - P0
+* Estruturação do Banco de Dados ( #25 ) - P0 - 21 pontos
   - [ ] Criação do projeto no Supabase
   - [ ] Criação das tabelas de cada entidade
   - [ ] Definir o relacionamento entre as entidades
   - [ ] Criar a API no projeto
   - [ ] Definir e criar Auth Policies e Edge functions para as Tabelas
 
-* Cadastro ( #9 ) - P0
+* Cadastro ( #9 ) - P0 - 13 pontos
 
   - [ ] O sistema deve permitir o cadastro de novos usuários com informações básicas (nome, e-mail, senha, telefone).
   - [ ] O usuário deve escolher um papel no momento do cadastro: Gerador, Coletor ou Receptor.
