@@ -36,21 +36,21 @@
 
 | Backlog Item                    | Atividade                                           | Issues | Pontos | Responsável   | Finalizada |
 | ------------------------------- | --------------------------------------------------- | ------ | ------ | ------------- | ---------- |
-| [Criação de Rotas]              | Criação do roteamento das telas                     | [#26]  | 5      | João Carlos   | - [ ]      |
+| [Criação de Rotas]              | Criação do roteamento das telas                     | [#26]  | 5      | João Carlos   | - [ x ]    |
 | [Integração com Banco de Dados] | Implementar integração com o Banco de Dados         | [#37]  | 8      | José Bernardo | - [ ]      |
-| [Frontend]                      | Estruturar tela Home                                | [#37]  | 4      | João Carlos   | - [ ]      |
-| [Frontend]                      | Criação Tela do Mapa                                | [#34]  | 4      | Luis Felipe   | - [ ]      |
-| [Frontend]                      | Criação da tela de Cadastro                         | [#9]   | 6      | Luis Felipe   | - [ ]      |
-| [Frontend]                      | Criação da tela de Login                            | [#24]  | 6      | Luis Felipe   | - [ ]      |
-| [Frontend]                      | Estruturar tela Opções                              | [#38]  | 4      | João Carlos   | - [ ]      |
-| [Frontend]                      | Estruturar tela Histórico                           | [#39]  | 4      | João Carlos   | - [ ]      |
-| [Frontend]                      | Estruturar tela Perfil                              | [#41]  | 4      | João Carlos   | - [ ]      |
+| [Frontend]                      | Estruturar tela Home                                | [#37]  | 4      | João Carlos   | - [ x ]    |
+| [Frontend]                      | Criação Tela do Mapa                                | [#34]  | 4      | Luis Felipe   | - [ x ]    |
+| [Frontend]                      | Criação da tela de Cadastro                         | [#9]   | 6      | Luis Felipe   | - [ x ]    |
+| [Frontend]                      | Criação da tela de Login                            | [#24]  | 6      | Luis Felipe   | - [ x ]    |
+| [Frontend]                      | Estruturar tela Opções                              | [#38]  | 4      | João Carlos   | - [ x ]    |
+| [Frontend]                      | Estruturar tela Histórico                           | [#39]  | 4      | João Carlos   | - [ x ]    |
+| [Frontend]                      | Estruturar tela Perfil                              | [#41]  | 4      | João Carlos   | - [ x ]    |
 | [Backend]                       | Criar DTO do Banco de Dados                         | [#36]  | 7      | José Bernardo | - [ ]      |
 | [Backend]                       | Criar instância do Supabase                         | [#35]  | 6      | José Bernardo | - [ ]      |
-| [Backend]                       | Planejamento do Banco de Dados                      | [#40]  | 8      | José Bernardo | - [ ]      |
-| [Backend]                       | Implementação do Banco de Dados                     | [#42]  | 4      | José Bernardo | - [ ]      |
-| [Backend]                       | Definir entidades e tabelas                         | [#43]  | 6      | José Bernardo | - [ ]      |
-| [Backend]                       | Criar e definir os relacionamentos entre as tabelas | [#44]  | 5      | José Bernardo | - [ ]      |
+| [Backend]                       | Planejamento do Banco de Dados                      | [#40]  | 8      | José Bernardo | - [ x ]    |
+| [Backend]                       | Implementação do Banco de Dados                     | [#42]  | 4      | José Bernardo | - [ x ]    |
+| [Backend]                       | Definir entidades e tabelas                         | [#43]  | 6      | José Bernardo | - [ x ]    |
+| [Backend]                       | Criar e definir os relacionamentos entre as tabelas | [#44]  | 5      | José Bernardo | - [ x ]    |
 
 ## Avaliação do Desempenho
 
