@@ -20,7 +20,7 @@
 | --------------- | --------------------------------------------------- |
 | Data de Início  | 09/10/2025                                          |
 | Data de Término | 21/10/2025                                          |
-| Total de Pontos | 130                                                 |
+| Total de Pontos | 99                                                  |
 | Duração         | 12 dias                                             |
 | Líder           | [José Bernardo](https://github.com/JBernardoFortes) |
 
@@ -45,13 +45,15 @@
 | [Frontend]                      | Estruturar tela Opções                              | [#38]  | 4      | João Carlos   | - [ x ]    |
 | [Frontend]                      | Estruturar tela Histórico                           | [#39]  | 4      | João Carlos   | - [ x ]    |
 | [Frontend]                      | Estruturar tela Perfil                              | [#41]  | 4      | João Carlos   | - [ x ]    |
-| [Backend]                       | Criar DTO do Banco de Dados                         | [#36]  | 7      | José Bernardo | - [ ]      |
+| [Backend]                       | Criar DTO do Banco de Dados                         | [#36]  | 7      | José Bernardo | - [ x ]    |
 | [Backend]                       | Criar instância do Supabase                         | [#35]  | 6      | José Bernardo | - [ ]      |
 | [Backend]                       | Planejamento do Banco de Dados                      | [#40]  | 8      | José Bernardo | - [ x ]    |
 | [Backend]                       | Implementação do Banco de Dados                     | [#42]  | 4      | José Bernardo | - [ x ]    |
 | [Backend]                       | Definir entidades e tabelas                         | [#43]  | 6      | José Bernardo | - [ x ]    |
 | [Backend]                       | Criar e definir os relacionamentos entre as tabelas | [#44]  | 5      | José Bernardo | - [ x ]    |
 | [Frontend]                      | Planejamento e implementação da tela de histórico   | [#51]  | 6      | João Carlos   | - [ ]      |
+| [Frontend]                      | Planejamento e implementação da tela de Perfil      | [#44]  | 5      | José Bernardo | - [ ]      |
+| [Frontend]                      | Criação da tela do mapa                             | [#44]  | 7      | Luis Felipe   | - [ ]      |
 
 ## Avaliação do Desempenho
 
