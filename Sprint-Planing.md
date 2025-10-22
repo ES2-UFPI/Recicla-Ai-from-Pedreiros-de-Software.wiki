@@ -59,9 +59,9 @@
 
 | Membro        | Desempenho  | Avaliação   |
 | ------------- | ----------- | ----------- |
-| José Bernardo | [Descrição] | [Avaliação] |
-| Luis Felipe   | [Descrição] | [Avaliação] |
-| João Carlos   | [Descrição] | [Avaliação] |
+| José Bernardo | [Descrição] | [1] |
+| Luis Felipe   | [Descrição] | [1] |
+| João Carlos   | [Descrição] | [1] |
 
 ## Sprint Review
 
