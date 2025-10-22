@@ -3,7 +3,6 @@
 - [1ª Iteração](#1ª-iteração)
 - [2ª Iteração](#2ª-iteração)
 
-
 # Histórico de revisões deste documento
 
 | Data       | Versão | Descrição              | Ator                                                |
@@ -52,16 +51,16 @@
 | [Backend]                       | Definir entidades e tabelas                         | [#43]  | 6      | José Bernardo | - [ x ]    |
 | [Backend]                       | Criar e definir os relacionamentos entre as tabelas | [#44]  | 5      | José Bernardo | - [ x ]    |
 | [Frontend]                      | Planejamento e implementação da tela de histórico   | [#51]  | 6      | João Carlos   | - [ ]      |
-| [Frontend]                      | Planejamento e implementação da tela de Perfil      | [#44]  | 5      | José Bernardo | - [ x ]      |
+| [Frontend]                      | Planejamento e implementação da tela de Perfil      | [#44]  | 5      | José Bernardo | - [ x ]    |
 | [Frontend]                      | Criação da tela do mapa                             | [#44]  | 7      | Luis Felipe   | - [ ]      |
 
 ## Avaliação do Desempenho
 
-| Membro        | Desempenho  | Avaliação   |
-| ------------- | ----------- | ----------- |
-| José Bernardo | [Descrição] | [1] |
-| Luis Felipe   | [Descrição] | [1] |
-| João Carlos   | [Descrição] | [1] |
+| Membro        | Desempenho                              | Avaliação |
+| ------------- | --------------------------------------- | --------- |
+| José Bernardo | Indivíduo realizou as tarefas propostas | [1]       |
+| Luis Felipe   | Indivíduo realizou as tarefas propostas | [1]       |
+| João Carlos   | Indivíduo realizou as tarefas propostas | [1]       |
 
 ## Sprint Review
 
