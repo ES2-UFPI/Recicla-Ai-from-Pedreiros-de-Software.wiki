@@ -50,9 +50,9 @@
 | [Backend]                       | Implementação do Banco de Dados                     | [#42]  | 4      | José Bernardo | - [ x ]    |
 | [Backend]                       | Definir entidades e tabelas                         | [#43]  | 6      | José Bernardo | - [ x ]    |
 | [Backend]                       | Criar e definir os relacionamentos entre as tabelas | [#44]  | 5      | José Bernardo | - [ x ]    |
-| [Frontend]                      | Planejamento e implementação da tela de histórico   | [#51]  | 6      | João Carlos   | - [ ]      |
+| [Frontend]                      | Planejamento e implementação da tela de histórico   | [#51]  | 6      | João Carlos   | - [ x ]    |
 | [Frontend]                      | Planejamento e implementação da tela de Perfil      | [#44]  | 5      | José Bernardo | - [ x ]    |
-| [Frontend]                      | Criação da tela do mapa                             | [#44]  | 7      | Luis Felipe   | - [ ]      |
+| [Frontend]                      | Criação da tela do mapa                             | [#44]  | 7      | Luis Felipe   | - [ x ]    |
 
 ## Avaliação do Desempenho
 
