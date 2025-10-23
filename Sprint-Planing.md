@@ -56,11 +56,11 @@
 
 ## Avaliação do Desempenho
 
-| Membro        | Desempenho                              | Avaliação |
-| ------------- | --------------------------------------- | --------- |
-| José Bernardo | Indivíduo realizou as tarefas propostas | [1]       |
-| Luis Felipe   | Indivíduo realizou as tarefas propostas | [1]       |
-| João Carlos   | Indivíduo realizou as tarefas propostas | [1]       |
+| Membro        | Desempenho                                                                                                                                                                                             | Avaliação |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------- |
+| José Bernardo | Indivíduo estruturou o projeto inicial, planejou e criou o banco de dados. Assim como também o layout da tela de Perfil e um layout temporário para a tela Home                                        | [1]       |
+| Luis Felipe   | Indivíduo estruturou a tela de Cadastro e Login, assim como também criou a tela de mapa e suas respectivas telas auxiliares ( Tela de listagem de localização e Tela de pesquisar por uma localizaçao) | [1]       |
+| João Carlos   | indivíduo estruturou a barra de navegação da aplicação e criou a tela de histórico de entregas                                                                                                         | [1]       |
 
 ## Sprint Review
 
