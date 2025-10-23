@@ -33,10 +33,10 @@
 
 ## Planejamento do Sprint
 
-| Backlog Item                    | Atividade                                           | Issues | Pontos | Responsável   | Finalizada |
+|                                 | Atividade                                           | Issues | Pontos | Responsável   | Finalizada |
 | ------------------------------- | --------------------------------------------------- | ------ | ------ | ------------- | ---------- |
-| [Criação de Rotas]              | Criação do roteamento das telas                     | [#26]  | 5      | João Carlos   | - [ x ]    |
-| [Integração com Banco de Dados] | Implementar integração com o Banco de Dados         | [#37]  | 8      | José Bernardo | - [ ]      |
+| [Backend]                       | Criação do roteamento das telas                     | [#26]  | 5      | João Carlos   | - [ x ]    |
+| [Backedn]                       | Implementar integração com o Banco de Dados         | [#37]  | 8      | José Bernardo | - [ ]      |
 | [Frontend]                      | Estruturar tela Home                                | [#37]  | 4      | João Carlos   | - [ x ]    |
 | [Frontend]                      | Criação Tela do Mapa                                | [#34]  | 4      | Luis Felipe   | - [ x ]    |
 | [Frontend]                      | Criação da tela de Cadastro                         | [#9]   | 6      | Luis Felipe   | - [ x ]    |
