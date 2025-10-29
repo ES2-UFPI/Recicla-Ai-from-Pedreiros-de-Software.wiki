@@ -3,11 +3,6 @@
 - [1ª Iteração](#1ª-iteração)
 - [2ª Iteração](#2ª-iteração)
 
-# Histórico de revisões deste documento
-
-| Data       | Versão | Descrição              | Ator                                                |
-| ---------- | ------ | ---------------------- | --------------------------------------------------- |
-| 05/10/2025 | 0.1    | Sprint 1: Planejamento | [José Bernardo](https://github.com/JBernardoFortes) |
 
 ---
 
