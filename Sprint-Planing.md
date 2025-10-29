@@ -33,26 +33,26 @@
 
 ## Planejamento do Sprint
 
-|                                 | Atividade                                           | Issues | Pontos | Responsável   | Finalizada |
-| ------------------------------- | --------------------------------------------------- | ------ | ------ | ------------- | ---------- |
-| [Backend]                       | Criação do roteamento das telas                     | [#26]  | 5      | João Carlos   | - [ x ]    |
-| [Backedn]                       | Implementar integração com o Banco de Dados         | [#37]  | 8      | José Bernardo | - [ ]      |
-| [Frontend]                      | Estruturar tela Home                                | [#37]  | 4      | João Carlos   | - [ x ]    |
-| [Frontend]                      | Criação Tela do Mapa                                | [#34]  | 4      | Luis Felipe   | - [ x ]    |
-| [Frontend]                      | Criação da tela de Cadastro                         | [#9]   | 6      | Luis Felipe   | - [ x ]    |
-| [Frontend]                      | Criação da tela de Login                            | [#24]  | 6      | Luis Felipe   | - [ x ]    |
-| [Frontend]                      | Estruturar tela Opções                              | [#38]  | 4      | João Carlos   | - [ x ]    |
-| [Frontend]                      | Estruturar tela Histórico                           | [#39]  | 4      | João Carlos   | - [ x ]    |
-| [Frontend]                      | Estruturar tela Perfil                              | [#41]  | 4      | João Carlos   | - [ x ]    |
-| [Backend]                       | Criar DTO do Banco de Dados                         | [#36]  | 7      | José Bernardo | - [ x ]    |
-| [Backend]                       | Criar instância do Supabase                         | [#35]  | 6      | José Bernardo | - [ ]      |
-| [Backend]                       | Planejamento do Banco de Dados                      | [#40]  | 8      | José Bernardo | - [ x ]    |
-| [Backend]                       | Implementação do Banco de Dados                     | [#42]  | 4      | José Bernardo | - [ x ]    |
-| [Backend]                       | Definir entidades e tabelas                         | [#43]  | 6      | José Bernardo | - [ x ]    |
-| [Backend]                       | Criar e definir os relacionamentos entre as tabelas | [#44]  | 5      | José Bernardo | - [ x ]    |
-| [Frontend]                      | Planejamento e implementação da tela de histórico   | [#51]  | 6      | João Carlos   | - [ x ]    |
-| [Frontend]                      | Planejamento e implementação da tela de Perfil      | [#44]  | 5      | José Bernardo | - [ x ]    |
-| [Frontend]                      | Criação da tela do mapa                             | [#44]  | 7      | Luis Felipe   | - [ x ]    |
+|            | Atividade                                           | Issues | Pontos | Responsável   | Finalizada |
+| ---------- | --------------------------------------------------- | ------ | ------ | ------------- | ---------- |
+| [Backend]  | Criação do roteamento das telas                     | [#26]  | 5      | João Carlos   | - [ x ]    |
+| [Backedn]  | Implementar integração com o Banco de Dados         | [#37]  | 8      | José Bernardo | - [ ]      |
+| [Frontend] | Estruturar tela Home                                | [#37]  | 4      | João Carlos   | - [ x ]    |
+| [Frontend] | Criação Tela do Mapa                                | [#34]  | 4      | Luis Felipe   | - [ x ]    |
+| [Frontend] | Criação da tela de Cadastro                         | [#9]   | 6      | Luis Felipe   | - [ x ]    |
+| [Frontend] | Criação da tela de Login                            | [#24]  | 6      | Luis Felipe   | - [ x ]    |
+| [Frontend] | Estruturar tela Opções                              | [#38]  | 4      | João Carlos   | - [ x ]    |
+| [Frontend] | Estruturar tela Histórico                           | [#39]  | 4      | João Carlos   | - [ x ]    |
+| [Frontend] | Estruturar tela Perfil                              | [#41]  | 4      | João Carlos   | - [ x ]    |
+| [Backend]  | Criar DTO do Banco de Dados                         | [#36]  | 7      | José Bernardo | - [ x ]    |
+| [Backend]  | Criar instância do Supabase                         | [#35]  | 6      | José Bernardo | - [ ]      |
+| [Backend]  | Planejamento do Banco de Dados                      | [#40]  | 8      | José Bernardo | - [ x ]    |
+| [Backend]  | Implementação do Banco de Dados                     | [#42]  | 4      | José Bernardo | - [ x ]    |
+| [Backend]  | Definir entidades e tabelas                         | [#43]  | 6      | José Bernardo | - [ x ]    |
+| [Backend]  | Criar e definir os relacionamentos entre as tabelas | [#44]  | 5      | José Bernardo | - [ x ]    |
+| [Frontend] | Planejamento e implementação da tela de histórico   | [#51]  | 6      | João Carlos   | - [ x ]    |
+| [Frontend] | Planejamento e implementação da tela de Perfil      | [#44]  | 5      | José Bernardo | - [ x ]    |
+| [Frontend] | Criação da tela do mapa                             | [#44]  | 7      | Luis Felipe   | - [ x ]    |
 
 ## Avaliação do Desempenho
 
@@ -66,29 +66,54 @@
 
 ### Planejado
 
-- [Descrever funcionalidades planejadas]
-- [Item planejado 2]
-- [Item planejado 3]
+- A princípio a principal funcionalidade que foi planejada seria a parte de cadastro e login de usuário, porém durante a sprint o foco dela foi mudado para implemnetar as principais telas afim de estruturar a base do projeto.
+  Além disso, foi implementado e planejado o funcionamento inicial do banco de dados e os relacionamentos de acordo com os fluxos discutidos durante as reuniões iniciais e as posteriores.
+
+#### Itens planejados
+
+- Implementar tela de cadastro
+- Implementar tela de Login
+- Implementar tela inicial
+- Implementar tela de Mapa e suas respectivas telas alternativas
+- Implementar tela de Histórico
+- Implementar tela de Perfil
+- Implementar as rotas de navegação entre as telas
+- Estruturar o banco de dados
+- Criar a instância do Supabase
+- Criar método de consumo da API na aplicação
 
 ### Implementado
 
-- [Descrever funcionalidades implementadas]
-- [Item implementado 2]
-- [Item implementado 3]
+- Foi implementando durante a primeira sprint o que foi planejado no segundo momento: As principais telas e seus respectivos layouts.
+
+#### Itens implemenentados
+
+- [x] Implementar tela de cadastro
+- [x] Implementar tela de Login
+- [x] Implementar tela inicial
+- [x] Implementar tela de Mapa e suas respectivas telas alternativas
+- [x] Implementar tela de Histórico
+- [x] Implementar tela de Perfil
+- [x] Implementar as rotas de navegação entre as telas
+- [x] Estruturar o banco de dados
 
 ## Sprint Retrospective
 
 ### Problemas
 
-- [Descrever problemas encontrados]
-- [Problema 2]
-- [Problema 3]
+- Durante a Sprint não foram identificados grandes problemas relacionados a competência técnica. Entretanto, é válido pontuar que talvez o entendimento dos fluxos da aplicação tenham ficado nebulosos em algumas partes, o que, por conseguinte, dificultou a atribuição de tarefas e planejamento durante o desenvolvimento da sprint.
+
+#### Problemas pontuais
+
+- Ambiguidade no entendimento do fluxo da aplicação
 
 ### Ações
 
-- [Descrever ações de melhoria]
-- [Ação 2]
-- [Ação 3]
+- Uma idéia para atenuar esse problema talvez seja melhorar a comunicação durante a sprint em relação à duvidas e concordância entre os membros sobre os fluxos e como a aplicação deve funcionar.
+
+#### Ações pontuais
+
+- Tentar tirar dúvidas o mais frequentemente possível afim de manter os fluxos da aplicação claros entre os membros do grupo com o intuito de preservar o sincronismo das idéias de como a aplicação deve ser desenvolvida. 
 
 ---
 
