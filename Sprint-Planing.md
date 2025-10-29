@@ -84,7 +84,7 @@
 
 ### Implementado
 
-- Foi implementando durante a primeira sprint o que foi planejado no segundo momento: As principais telas e seus respectivos layouts.
+- Foi implementando durante a primeira sprint o que foi planejado no segundo momento: As principais telas e seus respectivos layouts.Todavia, a parte de integração com o banco de dados não foi implementada com sucesso.
 
 #### Itens implemenentados
 
