@@ -3,7 +3,6 @@
 - [1ª Iteração](#1ª-iteração)
 - [2ª Iteração](#2ª-iteração)
 
-
 ---
 
 # 1ª Iteração
@@ -108,7 +107,7 @@
 
 #### Ações pontuais
 
-- Tentar tirar dúvidas o mais frequentemente possível afim de manter os fluxos da aplicação claros entre os membros do grupo com o intuito de preservar o sincronismo das idéias de como a aplicação deve ser desenvolvida. 
+- Tentar tirar dúvidas o mais frequentemente possível afim de manter os fluxos da aplicação claros entre os membros do grupo com o intuito de preservar o sincronismo das idéias de como a aplicação deve ser desenvolvida.
 
 ---
 
@@ -118,10 +117,10 @@
 
 | Descrição       | Valor           |
 | --------------- | --------------- |
-| Data de Início  | DD/MM/AAAA      |
-| Data de Término | DD/MM/AAAA      |
+| Data de Início  | 04/11/2025      |
+| Data de Término | 24/11/2025      |
 | Total de Pontos | [Pontos]        |
-| Duração         | XX dias         |
+| Duração         | 16 dias         |
 | Líder           | [Nome do líder] |
 
 ## Funções
@@ -134,9 +133,22 @@
 
 ## Planejamento do Sprint
 
-| Backlog Item | Atividade   | Issues | Pontos   | Responsável   | Finalizada |
-| ------------ | ----------- | ------ | -------- | ------------- | ---------- |
-| [Item]       | [Atividade] | #XX    | [Pontos] | [Responsável] | [ ]        |
+| Backlog Item | Atividade                                                                                                     | Issues | Pontos   | Responsável | Finalizada |
+| ------------ | ------------------------------------------------------------------------------------------------------------- | ------ | -------- | ----------- | ---------- |
+| [Item]       | [Implementar integração com o banco de Dados]                                                                 | #XX    | [Pontos] | []          | [ ]        |
+| [Item]       | [Criar Mock de duas contas]                                                                                   | #XX    | [Pontos] | []          | [ ]        |
+| [Item]       | [Criar o gerenciador de estado global que vai gerenciar qual tipo de conta está ativa no momento]             | #XX    | [Pontos] | []          | [ ]        |
+| [Item]       | [Criar o roteamento para a tela de inventário]                                                                | #XX    | [Pontos] | []          | [ ]        |
+| [Item]       | [Criar e estruturar o layout da tela de inventário de acordo com o DTO fornecido]                             | #XX    | [Pontos] | []          | [ ]        |
+| [Item]       | [Possibilitar o cadastro de itens em um inventário de resíduo]                                                | #XX    | [Pontos] | []          | [ ]        |
+| [Item]       | [Possibilitar a exclusão de itens em um inventário de resíduo]                                                | #XX    | [Pontos] | []          | [ ]        |
+| [Item]       | [Possibilitar a formação de 'pacotes' de resíduo]                                                             | #XX    | [Pontos] | []          | [ ]        |
+| [Item]       | [Possibilitar a exclusão destes pacotes]                                                                      | #XX    | [Pontos] | []          | [ ]        |
+| [Item]       | [Possibilitar a formação de 'pacotes' de resíduo]                                                             | #XX    | [Pontos] | []          | [ ]        |
+| [Item]       | [Criar ponto de coleta para o coletor]                                                                        | #XX    | [Pontos] | []          | [ ]        |
+| [Item]       | [Possibilitar a oferta de pacotes pelo gerador]                                                               | #XX    | [Pontos] | []          | [ ]        |
+| [Item]       | [Criar cards para representar as ofertas de 'volta' quando as ofertas forem aceitas por um coletor]           | #XX    | [Pontos] | []          | [ ]        |
+| [Item]       | [Adicionar a possibilidade dele visualizar o ponto de coleta e a distância relativa à localização dele atual] | #XX    | [Pontos] | []          | [ ]        |
 
 ## Avaliação do Desempenho
 
