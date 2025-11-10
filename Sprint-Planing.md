@@ -135,21 +135,20 @@
 
 | Backlog Item | Atividade                                                                                                   | Issues | Pontos   | Responsável   | Finalizada |
 | ------------ | ----------------------------------------------------------------------------------------------------------- | ------ | -------- | ------------- | ---------- |
-| [Item]       | Implementar integração com o banco de Dados                                                                 | #XX    | [Pontos] | José Bernardo | [ x ]      |
+| [Item]       | Implementar integração com o banco de Dados                                                                 | #XX    | [Pontos] | José Bernardo | [ ]        |
 | [Item]       | Criar Mock de duas contas                                                                                   | #XX    | [Pontos] | []            | [ ]        |
 | [Item]       | Criar o gerenciador de estado global que vai gerenciar qual tipo de conta está ativa no momento             | #XX    | [Pontos] | []            | [ ]        |
-| [Item]       | Criar o roteamento para a tela de inventário                                                                | #XX    | [Pontos] | []            | [ ]        |
-| [Item]       | Criar e estruturar o layout da tela de inventário de acordo com o DTO fornecido                             | #XX    | [Pontos] | []            | [ ]        |
-| [Item]       | Possibilitar o cadastro de itens em um inventário de resíduo                                                | #XX    | [Pontos] | []            | [ ]        |
-| [Item]       | Possibilitar a exclusão de itens em um inventário de resíduo                                                | #XX    | [Pontos] | []            | [ ]        |
+| [Item]       | Criar o roteamento para a tela de inventário                                                                | #XX    | [Pontos] | José Bernardo | [ ]        |
+| [Item]       | Criar e estruturar o layout da tela de inventário de acordo com o DTO fornecido                             | #XX    | [Pontos] | José Bernardo | [ ]        |
+| [Item]       | Possibilitar o cadastro de itens em um inventário de resíduo no banco de dados                              | #XX    | [Pontos] | []            | [ ]        |
+| [Item]       | Criar tela de pacotes                                                                                       | #XX    | [Pontos] | []            | [ ]        |
+| [Item]       | Possibilitar a exclusão de itens em um inventário de resíduo no banco de dados                              | #XX    | [Pontos] | []            | [ ]        |
 | [Item]       | Possibilitar a formação de 'pacotes' de resíduo                                                             | #XX    | [Pontos] | []            | [ ]        |
 | [Item]       | Possibilitar a exclusão destes pacotes                                                                      | #XX    | [Pontos] | []            | [ ]        |
-| [Item]       | Possibilitar a formação de 'pacotes' de resíduo                                                             | #XX    | [Pontos] | []            | [ ]        |
 | [Item]       | Criar ponto de coleta para o coletor                                                                        | #XX    | [Pontos] | []            | [ ]        |
 | [Item]       | Possibilitar a oferta de pacotes pelo gerador                                                               | #XX    | [Pontos] | []            | [ ]        |
 | [Item]       | Criar cards para representar as ofertas de 'volta' quando as ofertas forem aceitas por um coletor           | #XX    | [Pontos] | []            | [ ]        |
 | [Item]       | Adicionar a possibilidade dele visualizar o ponto de coleta e a distância relativa à localização dele atual | #XX    | [Pontos] | []            | [ ]        |
-| [Item]       | Criar tela de inventário                                                                                    | #XX    | [Pontos] | José Bernardo | [ ]        |
 
 ## Avaliação do Desempenho
 
