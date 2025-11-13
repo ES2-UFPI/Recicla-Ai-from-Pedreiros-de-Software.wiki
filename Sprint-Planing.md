@@ -142,7 +142,7 @@
 | [Item]       | Criar e estruturar o layout da tela de inventário de acordo com o DTO fornecido                             | #XX    | [Pontos] | José Bernardo | [ ]        |
 | [Item]       | Possibilitar o cadastro de itens em um inventário de resíduo no banco de dados                              | #XX    | [Pontos] | []            | [ ]        |
 | [Item]       | Criar tela de pacotes                                                                                       | #XX    | [Pontos] | []            | [ ]        |
-| [Item]       | Possibilitar a exclusão de itens em um inventário de resíduo no banco de dados                              | #XX    | [Pontos] | []            | [ ]        |
+| [Item]       | Possibilitar a exclusão de itens em um inventário de resíduo no banco de dados                              | #XX    | [Pontos] | José Bernardo            | [ ]        |
 | [Item]       | Possibilitar a formação de 'pacotes' de resíduo                                                             | #XX    | [Pontos] | []            | [ ]        |
 | [Item]       | Possibilitar a exclusão destes pacotes                                                                      | #XX    | [Pontos] | []            | [ ]        |
 | [Item]       | Criar ponto de coleta para o coletor                                                                        | #XX    | [Pontos] | []            | [ ]        |
