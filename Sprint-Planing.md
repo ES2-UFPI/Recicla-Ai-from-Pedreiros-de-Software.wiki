@@ -146,7 +146,7 @@
 | [Item]       | Possibilitar a formação de 'pacotes' de resíduo                                                             | [#69]    | 7 | João Carlos          | - [ ]        |
 | [Item]       | Possibilitar a exclusão destes pacotes                                                                      | [#69]    | 5 | João Carlos          | - [ ]        |
 | [Item]       | Criar ponto de coleta para o coletor                                                                        | [#1]    | 8 | []            | - [ ]        |
-| [Item]       | Possibilitar a oferta de pacotes pelo gerador                                                               | [#62]    | 8 | []            | - [ ]        |
+| [Item]       | Possibilitar a oferta de pacotes pelo gerador                                                               | [#62]    | 8 | João Carlos           | - [ ]        |
 | [Item]       | Criar cards para representar as ofertas de 'volta' quando as ofertas forem aceitas por um coletor           | [#63]    | 7 | []            | - [ ]        |
 | [Item]       | Adicionar a possibilidade dele visualizar o ponto de coleta e a distância relativa à localização dele atual | [#63]    | 8 | []            | - [ ]        |
 
