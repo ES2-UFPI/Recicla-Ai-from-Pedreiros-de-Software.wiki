@@ -140,7 +140,7 @@
 | [Item]       | Criar o gerenciador de estado global que vai gerenciar qual tipo de conta está ativa no momento             | #XX    | [Pontos] | []            | [ ]        |
 | [Item]       | Criar o roteamento para a tela de inventário                                                                | #XX    | [Pontos] | José Bernardo | [ ]        |
 | [Item]       | Criar e estruturar o layout da tela de inventário de acordo com o DTO fornecido                             | #XX    | [Pontos] | José Bernardo | [ ]        |
-| [Item]       | Possibilitar o cadastro de itens em um inventário de resíduo no banco de dados                              | #XX    | [Pontos] | []            | [ ]        |
+| [Item]       | Possibilitar o cadastro de itens em um inventário de resíduo no banco de dados                              | #XX    | [Pontos] | José Bernardo            | [ ]        |
 | [Item]       | Criar tela de pacotes                                                                                       | #XX    | [Pontos] | []            | [ ]        |
 | [Item]       | Possibilitar a exclusão de itens em um inventário de resíduo no banco de dados                              | #XX    | [Pontos] | José Bernardo            | [ ]        |
 | [Item]       | Possibilitar a formação de 'pacotes' de resíduo                                                             | #XX    | [Pontos] | []            | [ ]        |
