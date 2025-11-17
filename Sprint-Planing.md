@@ -119,36 +119,37 @@
 | --------------- | --------------- |
 | Data de Início  | 04/11/2025      |
 | Data de Término | 24/11/2025      |
-| Total de Pontos | 101             |
+| Total de Pontos | 103             |
 | Duração         | 16 dias         |
 | Líder           | [Nome do líder] |
 
 ## Funções
 
-| Função               | Nome                                                |
-| -------------------- | --------------------------------------------------- |
-| Desenvolvedor        | [José Bernardo](https://github.com/JBernardoFortes) |
-| Desenvolvedor        | [Luis Felipe](https://github.com/lipedevcode)       |
-| Desenvolvedor        | [João Carlos](https://github.com/joaocarlos1709)    |
+| Função        | Nome                                                |
+| ------------- | --------------------------------------------------- |
+| Desenvolvedor | [José Bernardo](https://github.com/JBernardoFortes) |
+| Desenvolvedor | [Luis Felipe](https://github.com/lipedevcode)       |
+| Desenvolvedor | [João Carlos](https://github.com/joaocarlos1709)    |
 
 ## Planejamento do Sprint
 
-| Backlog Item | Atividade                                                                                                   | Issues | Pontos   | Responsável   | Finalizada |
-| ------------ | ----------------------------------------------------------------------------------------------------------- | ------ | -------- | ------------- | ---------- |
-| [Item]       | Implementar integração com o banco de Dados                                                                 | [#30]    | 8 | José Bernardo | - [ x ]        |
-| [Item]       | Criar Mock de duas contas                                                                                   | [#XX]    | 8 | []            | - [ ]        |
-| [Item]       | Criar o gerenciador de estado global que vai gerenciar qual tipo de conta está ativa no momento             | [#XX]    | 6 | []          | - [ ]        |
-| [Item]       | Criar o roteamento para a tela de inventário                                                                | [#66]    | 6 | José Bernardo | - [ x ]        |
-| [Item]       | Criar e estruturar o layout da tela de inventário de acordo com o DTO fornecido                             | [#65]    | 8 | José Bernardo | - [ x ]        |
-| [Item]       | Possibilitar o cadastro de itens em um inventário de resíduo no banco de dados                              | [#68]    | 7 | José Bernardo            | - [ ]        |
-| [Item]       | Criar tela de pacotes                                                                                       | [#70]    | 6 | João Carlos          | - [ ]        |
-| [Item]       | Possibilitar a exclusão de itens em um inventário de resíduo no banco de dados                              | [#68]    | 7 | José Bernardo            | - [ ]        |
-| [Item]       | Possibilitar a formação de 'pacotes' de resíduo                                                             | [#69]    | 7 | João Carlos          | - [ ]        |
-| [Item]       | Possibilitar a exclusão destes pacotes                                                                      | [#69]    | 5 | João Carlos          | - [ ]        |
-| [Item]       | Criar ponto de coleta para o coletor                                                                        | [#1]    | 8 | []            | - [ ]        |
-| [Item]       | Possibilitar a oferta de pacotes pelo gerador                                                               | [#62]    | 8 | João Carlos           | - [ ]        |
-| [Item]       | Criar cards para representar as ofertas de 'volta' quando as ofertas forem aceitas por um coletor           | [#63]    | 7 | []            | - [ ]        |
-| [Item]       | Adicionar a possibilidade dele visualizar o ponto de coleta e a distância relativa à localização dele atual | [#63]    | 8 | []            | - [ ]        |
+| Backlog Item | Atividade                                                                                                   | Issues | Pontos | Responsável   | Finalizada |
+| ------------ | ----------------------------------------------------------------------------------------------------------- | ------ | ------ | ------------- | ---------- |
+| [Item]       | Implementar integração com o banco de Dados                                                                 | [#30]  | 8      | José Bernardo | - [ x ]    |
+| [Item]       | Criar Mock de duas contas                                                                                   | [#XX]  | 8      | []            | - [ ]      |
+| [Item]       | Criar o gerenciador de estado global que vai gerenciar qual tipo de conta está ativa no momento             | [#XX]  | 6      | []            | - [ ]      |
+| [Item]       | Criar o roteamento para a tela de inventário                                                                | [#66]  | 6      | José Bernardo | - [ x ]    |
+| [Item]       | Criar e estruturar o layout da tela de inventário de acordo com o DTO fornecido                             | [#65]  | 8      | José Bernardo | - [ x ]    |
+| [Item]       | Possibilitar o cadastro de itens em um inventário de resíduo no banco de dados                              | [#68]  | 7      | José Bernardo | - [ ]      |
+| [Item]       | Criar tela de pacotes                                                                                       | [#70]  | 6      | João Carlos   | - [ ]      |
+| [Item]       | Possibilitar a exclusão de itens em um inventário de resíduo no banco de dados                              | [#68]  | 7      | José Bernardo | - [ ]      |
+| [Item]       | Possibilitar a formação de 'pacotes' de resíduo                                                             | [#69]  | 7      | João Carlos   | - [ ]      |
+| [Item]       | Possibilitar a exclusão destes pacotes                                                                      | [#69]  | 5      | João Carlos   | - [ ]      |
+| [Item]       | Criar ponto de coleta para o coletor                                                                        | [#1]   | 8      | []            | - [ ]      |
+| [Item]       | Possibilitar a oferta de pacotes pelo gerador                                                               | [#62]  | 8      | João Carlos   | - [ ]      |
+| [Item]       | Criar cards para representar as ofertas de 'volta' quando as ofertas forem aceitas por um coletor           | [#63]  | 7      | []            | - [ ]      |
+| [Item]       | Adicionar a possibilidade dele visualizar o ponto de coleta e a distância relativa à localização dele atual | [#63]  | 8      | []            | - [ ]      |
+| [Item]       | Criar pipeline do projeto                                                                                   | [#76]  | 2      | José Bernardo | - [ ]      |
 
 ## Avaliação do Desempenho
 
