@@ -129,7 +129,7 @@
 | ------------- | --------------------------------------------------- |
 | Desenvolvedor | [José Bernardo](https://github.com/JBernardoFortes) |
 | Desenvolvedor | [Luis Felipe](https://github.com/lipedevcode)       |
-| Desenvolvedor | [João Carlos](https://github.com/joaocarlos1709)    |
+| Líder, Desenvolvedor | [João Carlos](https://github.com/joaocarlos1709)    |
 
 ## Planejamento do Sprint
 
