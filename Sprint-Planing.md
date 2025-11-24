@@ -121,7 +121,7 @@
 | Data de Término | 24/11/2025      |
 | Total de Pontos | 103             |
 | Duração         | 16 dias         |
-| Líder           | [Nome do líder] |
+| Líder           | [João Carlos] |
 
 ## Funções
 
@@ -140,24 +140,24 @@
 | [Item]       | Criar o gerenciador de estado global que vai gerenciar qual tipo de conta está ativa no momento             | [#XX]  | 6      | []            | - [ ]      |
 | [Item]       | Criar o roteamento para a tela de inventário                                                                | [#66]  | 6      | José Bernardo | - [ x ]    |
 | [Item]       | Criar e estruturar o layout da tela de inventário de acordo com o DTO fornecido                             | [#65]  | 8      | José Bernardo | - [ x ]    |
-| [Item]       | Possibilitar o cadastro de itens em um inventário de resíduo no banco de dados                              | [#68]  | 7      | José Bernardo | - [ ]      |
-| [Item]       | Criar tela de pacotes                                                                                       | [#70]  | 6      | João Carlos   | - [ ]      |
-| [Item]       | Possibilitar a exclusão de itens em um inventário de resíduo no banco de dados                              | [#68]  | 7      | José Bernardo | - [ ]      |
-| [Item]       | Possibilitar a formação de 'pacotes' de resíduo                                                             | [#69]  | 7      | João Carlos   | - [ ]      |
-| [Item]       | Possibilitar a exclusão destes pacotes                                                                      | [#69]  | 5      | João Carlos   | - [ ]      |
+| [Item]       | Possibilitar o cadastro de itens em um inventário de resíduo no banco de dados                              | [#68]  | 7      | José Bernardo | - [ X ]      |
+| [Item]       | Criar tela de pacotes                                                                                       | [#70]  | 6      | João Carlos   | - [ X ]      |
+| [Item]       | Possibilitar a exclusão de itens em um inventário de resíduo no banco de dados                              | [#68]  | 7      | José Bernardo | - [ X ]      |
+| [Item]       | Possibilitar a formação de 'pacotes' de resíduo                                                             | [#69]  | 7      | João Carlos   | - [ X ]      |
+| [Item]       | Possibilitar a exclusão destes pacotes                                                                      | [#69]  | 5      | João Carlos   | - [ X ]      |
 | [Item]       | Criar ponto de coleta para o coletor                                                                        | [#1]   | 8      | []            | - [ ]      |
 | [Item]       | Possibilitar a oferta de pacotes pelo gerador                                                               | [#62]  | 8      | João Carlos   | - [ ]      |
 | [Item]       | Criar cards para representar as ofertas de 'volta' quando as ofertas forem aceitas por um coletor           | [#63]  | 7      | []            | - [ ]      |
 | [Item]       | Adicionar a possibilidade dele visualizar o ponto de coleta e a distância relativa à localização dele atual | [#63]  | 8      | []            | - [ ]      |
-| [Item]       | Criar pipeline do projeto                                                                                   | [#76]  | 2      | José Bernardo | - [ ]      |
+| [Item]       | Criar pipeline do projeto                                                                                   | [#76]  | 2      | José Bernardo | - [ X ]      |
 
 ## Avaliação do Desempenho
 
 | Membro        | Desempenho  | Avaliação   |
 | ------------- | ----------- | ----------- |
-| José Bernardo | [Descrição] | [Avaliação] |
-| Luis Felipe   | [Descrição] | [Avaliação] |
-| João Carlos   | [Descrição] | [Avaliação] |
+| José Bernardo | [Indivíduo implementou integração com o banco de dados, criou e estruturou tela de inventário com cadastro e exclusão de itens, criou pipeline do projeto] | [1] |
+| Luis Felipe   | [Indivíduo implementou fluxo do gerador, componentizou itens e pacotes da tela de inventário, fez persistência de pacotes e ofertas] | [1] |
+| João Carlos   | [Indivíduo criou a tela de pacotes, implementou a criação e exclusão de pacotes de resíduos do inventário] | [1] |
 
 ## Sprint Review
 
