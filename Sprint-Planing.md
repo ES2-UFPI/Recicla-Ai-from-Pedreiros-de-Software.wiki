@@ -155,9 +155,9 @@
 
 | Membro        | Desempenho  | Avaliação   |
 | ------------- | ----------- | ----------- |
-| José Bernardo | [Indivíduo implementou integração com o banco de dados, criou e estruturou tela de inventário com cadastro e exclusão de itens, criou pipeline do projeto] | [1] |
-| Luis Felipe   | [Indivíduo implementou fluxo do gerador, componentizou itens e pacotes da tela de inventário, fez persistência de pacotes e ofertas] | [1] |
-| João Carlos   | [Indivíduo criou a tela de pacotes, implementou a criação e exclusão de pacotes de resíduos do inventário] | [1] |
+| José Bernardo | Indivíduo implementou integração com o banco de dados, criou e estruturou tela de inventário com cadastro e exclusão de itens, criou pipeline do projeto | [1] |
+| Luis Felipe   | Indivíduo implementou fluxo do gerador, componentizou itens e pacotes da tela de inventário, fez persistência de pacotes e ofertas | [1] |
+| João Carlos   | Indivíduo criou a tela de pacotes, implementou a criação e exclusão de pacotes de resíduos do inventário | [1] |
 
 ## Sprint Review
 
