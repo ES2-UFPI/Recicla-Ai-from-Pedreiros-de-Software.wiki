@@ -163,11 +163,43 @@
 
 ### Planejado
 
-- [Item planejado]
+- A segunda sprint focou na implementação das funcionalidades principais e na integração com o banco de dados, que havia ficado pendente na sprint anterior. O objetivo principal era permitir o cadastro e gerenciamento de itens e pacotes de resíduos, além de começar a estruturar a lógica para o ponto de coleta e as ofertas no sistema.
+
+### Itens planejados
+
+- Implementar integração com o banco de Dados
+- Criar Mock de duas contas
+- Criar o gerenciador de estado global
+- Criar o roteamento para a tela de inventário
+- Criar e estruturar o layout da tela de inventário de acordo com o DTO fornecido
+- Possibilitar o cadastro de itens em um inventário de resíduo no banco de dados
+- Criar tela de pacotes
+- Possibilitar a exclusão de itens em um inventário de resíduo no banco de dados
+- Possibilitar a formação de 'pacotes' de resíduo
+- Possibilitar a exclusão destes pacotes
+- Criar ponto de coleta para o coletor
+- Possibilitar a oferta de pacotes pelo gerador
+- Criar cards para representar as ofertas de 'volta'
+- Adicionar a possibilidade de visualizar o ponto de coleta e a distância relativa
+- Criar pipeline do projeto
 
 ### Implementado
 
-- [Item implementado]
+- Durante a segunda sprint, uma grande parte das atividades planejadas foi concluída, especialmente o gerenciamento de inventário e pacotes de resíduos, o que representa um avanço significativo nas funcionalidades do projeto. A integração com o banco de dados foi estabelecida com sucesso para essas funcionalidades.
+  Além disso, foi implementada a lógica de ofertas a partir de pacotes e a visualização dessas ofertas.
+  
+### Itens implementados
+
+- Implementar integração com o banco de Dados
+- Criar o roteamento para a tela de inventário
+- Criar e estruturar o layout da tela de inventário de acordo com o DTO fornecido
+- Possibilitar o cadastro de itens em um inventário de resíduo no banco de dados
+- Criar tela de pacotes
+- Possibilitar a exclusão de itens em um inventário de resíduo no banco de dados
+- Possibilitar a formação de 'pacotes' de resíduo
+- Possibilitar a exclusão destes pacotes
+- Possibilitar a oferta de pacotes pelo gerador
+- Criar pipeline do projeto
 
 ## Sprint Retrospective
 
