@@ -231,4 +231,9 @@
 - Composto (PackageComponent): Representa a coleção (o nó composto da árvore). A classe PackageComponent pode conter e gerenciar um conjunto de outros componentes (InventoryItemComponents).
 - Os métodos de cálculo (getWeight() e getValue()) no PackageComponent delegam a responsabilidade para seus itens filhos e somam os resultados. Isso permite que um pacote seja tratado como um único item ao calcular suas propriedades totais.
 
+## Testes
+
+### Durante a Sprint 2, a integração do inventário com o banco de dados do Supabase foi desenvolvida seguindo os princípios de TDD (Test-Driven Development). O objetivo era garantir que o fluxo completo — carregar itens do usuário, mapear dados do Supabase e disponibilizar o inventário na interface — fosse implementado com segurança e sem regressões. Esse TDD foi desenvolvido pelo José Bernardo, e está disponível no link: 
+    https://github.com/ES2-UFPI/Recicla-Ai-from-Pedreiros-de-Software/commit/b56619a822d640422a22ac4d4b4f83697637afdd
+
 ---
