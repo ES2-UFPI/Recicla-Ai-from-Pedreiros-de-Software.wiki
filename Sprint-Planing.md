@@ -145,10 +145,9 @@
 | [Backend]       | Possibilitar a exclusão de itens em um inventário de resíduo no banco de dados                              | [#68]  | 7      | José Bernardo | - [ X ]      |
 | [Backend]       | Possibilitar a formação de 'pacotes' de resíduo                                                             | [#69]  | 7      | João Carlos   | - [ X ]      |
 | [Backend]       | Possibilitar a exclusão destes pacotes                                                                      | [#69]  | 5      | João Carlos   | - [ X ]      |
-| [Backend]       | Criar ponto de coleta para o coletor                                                                        | [#1]   | 8      | []            | - [ ]      |
-| [Backend]       | Possibilitar a oferta de pacotes pelo gerador                                                               | [#62]  | 8      | João Carlos   | - [ ]      |
+| [Backend]       | Criar ponto de coleta para o coletor                                                                        | [#1]   | 8      | []            | - [ X ]      |
+| [Backend]       | Possibilitar a oferta de pacotes pelo gerador                                                               | [#62]  | 8      | Luis Felipe   | - [ X ]      |
 | [Frontend]       | Criar cards para representar as ofertas de 'volta' quando as ofertas forem aceitas por um coletor           | [#63]  | 7      | []            | - [ ]      |
-| [Frontend]       | Adicionar a possibilidade dele visualizar o ponto de coleta e a distância relativa à localização dele atual | [#63]  | 8      | []            | - [ ]      |
 | [Backend]       | Criar pipeline do projeto                                                                                   | [#76]  | 2      | José Bernardo | - [ X ]      |
 
 ## Avaliação do Desempenho
