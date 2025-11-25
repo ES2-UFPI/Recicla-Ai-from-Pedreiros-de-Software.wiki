@@ -219,4 +219,17 @@
 
 - Priorização de lógica de negócio sobre layout.
 
+## Padrões de projeto
+
+### Composite
+
+- Foi utilizado o Padrão de Projeto Composite para gerenciar de forma flexível e eficiente tanto os itens individuais de resíduo quanto os pacotes compostos por esses itens.
+  O principal objetivo do Composite é permitir que o código cliente trate objetos individuais e coleções de objetos de maneira uniforme.
+  
+- Componente Base (Tratamento Uniforme): Tanto os itens individuais quanto os pacotes implementam uma interface comum.
+- Folhas (InventoryItemComponent): Representam os itens atômicos (folhas da árvore).
+- A classe InventoryItemComponent encapsula um item de resíduo do inventário, representando a menor unidade que pode ser gerenciada e que contribui com seu peso e valor.
+- Composto (PackageComponent): Representa a coleção (o nó composto da árvore). A classe PackageComponent pode conter e gerenciar um conjunto de outros componentes (InventoryItemComponents).
+- Os métodos de cálculo (getWeight() e getValue()) no PackageComponent delegam a responsabilidade para seus itens filhos e somam os resultados. Isso permite que um pacote seja tratado como um único item ao calcular suas propriedades totais.
+
 ---
