@@ -99,7 +99,7 @@
 
 #### Problemas pontuais
 
-- Ambiguidade no entendimento do fluxo da aplicação
+- Ambiguidade no entendimento do fluxo da aplicação.
 
 ### Ações
 
@@ -205,10 +205,18 @@
 
 ### Problemas
 
-- [Problema identificado]
+- Durante a segunda sprint, os problemas pontuais identificados na primeira sprint (ambiguidade no entendimento dos fluxos) permaneceram e afetaram a conclusão total das tarefas. Embora a competência técnica não tenha sido um obstáculo, a clareza sobre como as novas funcionalidades (como ofertas e pontos de coleta) se encaixam no sistema pode ter levado à paralisação ou adiamento dessas tarefas.
+
+#### Problemas pontuais
+
+- Persistência de ambiguidade nos fluxos.
 
 ### Ações
 
-- [Ação de melhoria]
+- As ações propostas na primeira sprint precisam ser reforçadas.
+
+#### Ações pontuais
+
+- Priorização de lógica de negócio sobre layout.
 
 ---
